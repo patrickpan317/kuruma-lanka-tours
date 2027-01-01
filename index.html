@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuruma Lanka Tours</title>
+<meta name="claude:search" content="A tour company website for Kuruma Lanka Tours, a private driver in Sri Lanka. Visitors spin a van, a sedan and a small car around, see the 8 day package prices in their own currency, drag a vehicle along a relief map of the route, and tap a moving strip of photos to read reviews, then message on WhatsApp.">
+<meta name="description" content="Private tours of Sri Lanka with your own driver. See the vehicles, the 8 day package prices and the routes, then message Nalin on WhatsApp.">
+<meta name="theme-color" content="#8d153a">
+<meta property="og:title" content="Kuruma Lanka Tours"><meta property="og:description" content="Private tours of Sri Lanka with your own driver. 5.0 from 30 Google reviews."><meta property="og:type" content="website"><meta property="og:image" content="share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="flag.svg"><link rel="preload" href="work-sans-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"Kuruma Lanka Tours","telephone":"+94763569342","email":"nalinekanayake200@gmail.com","areaServed":"Sri Lanka","openingHours":"Mo-Su","sameAs":["https://www.facebook.com/KurumaLankaTours","https://www.instagram.com/kuruma.lanka.tours.and.taxi","https://www.youtube.com/@NalinsNotes","https://www.tiktok.com/@kuruma.lk"]}</script>
+<style>
+@font-face{font-family:"Work Sans";src:url(work-sans-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(work-sans-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Raleway;src:url(raleway-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Raleway;src:url(raleway-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+/* Colours come from the Sri Lankan flag */
+:root{--maroon:#8d153a;--green:#00534e;--deep:#00403c;--saffron:#ffbe29;--orange:#eb7400;--sand:#fff5dc;--ink:#241016;--soft:#5d4a50;--gut:20px}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--ink);color-scheme:light;font:500 17px/1.6 Raleway,Helvetica,Arial,sans-serif;font-variant-numeric:lining-nums;font-feature-settings:"lnum";overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,nav,.btn,blockquote,.row b,.price,.pick b,.seg,.stats b{font-family:"Work Sans",Arial,sans-serif;font-weight:900}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-.02em;color:var(--maroon);margin-bottom:26px;text-wrap:balance}
+h3{font-size:19px;line-height:1.25}
+img{display:block;width:100%;height:auto}a{color:inherit}ul,ol{list-style:none;padding:0}
+.w{max-width:1200px;margin:0 auto;padding-inline:var(--gut)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.nb{white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border:2px solid transparent;border-radius:99px;background:var(--maroon);color:#fff;font-size:15px;font-style:normal;line-height:1.2;text-decoration:none;text-align:center;cursor:pointer}
+.btn.gold{background:var(--saffron);color:#3a0716;min-height:54px;padding-inline:26px;font-size:16px}
+.btn.ghost{background:none;border-color:currentColor;color:inherit}
+.btn.line{background:none;border-color:var(--maroon);color:var(--maroon)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+section{padding:84px 0}
+
+nav{position:sticky;top:0;z-index:5;background:var(--maroon);color:#fff;border-bottom:5px solid var(--saffron)}
+nav .w{position:relative;z-index:1;display:flex;align-items:center;gap:28px;min-height:64px}
+nav a{text-decoration:none;font-size:15px;font-weight:800}
+nav .brand{display:flex;align-items:center;gap:10px;margin-right:auto;font-size:21px;font-weight:900;letter-spacing:-.01em;min-height:44px}
+.flag{width:34px;border-radius:2px;flex:none}nav .btn{background:#fff;color:var(--maroon);min-height:44px}
+
+.hero{display:grid;grid-template-columns:5fr 7fr;background:var(--maroon);color:#fff}
+.copy{display:flex;flex-direction:column;justify-content:center;gap:24px;padding:36px 32px 36px max(var(--gut),calc((100vw - 1160px)/2))}
+h1{font-size:clamp(56px,6.6vw,92px);line-height:.92;letter-spacing:-.035em}
+h1 span{display:block;font-size:clamp(20px,.3em,27px);line-height:1.15;letter-spacing:-.01em;margin-top:14px}
+.shot{overflow:hidden;position:relative}.shot img{height:100%;min-height:540px;max-height:680px;object-fit:cover;object-position:62% 30%;animation:drift 16s ease-in-out infinite alternate}@keyframes drift{to{transform:scale(1.07)}}
+.trust{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px;padding-block:18px;font-size:15px;font-weight:700;color:var(--green)}
+
+.ride{z-index:2;position:absolute;left:0;right:50px;bottom:-4px;height:0}.ride button{position:absolute;left:0;bottom:-10px;width:50px;height:44px;padding:0;border:0;background:none;cursor:grab;touch-action:none;display:flex;align-items:flex-end;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.ride img{width:34px;height:auto;margin-bottom:10px;max-width:none;pointer-events:none;transition:transform .25s}.ride .held{cursor:grabbing}.ride .held img{margin-bottom:12px}
+/* Packages */
+#packages{background:linear-gradient(#dfe3e6,#f3f4f5 46%,#e6e9eb);padding:76px 0 64px}
+.show{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);grid-template-areas:"head stage" "info stage" "picks picks";grid-template-rows:auto 1fr auto;gap:0 12px}
+.head{grid-area:head}.head h2{margin-bottom:24px}.info{grid-area:info}.picks{grid-area:picks}
+.stage{grid-area:stage;position:relative;align-self:center;margin-right:calc(-1*min(70px,max(0px,(100vw - 1200px)/2)))}
+.stage canvas{display:block;width:100%;height:auto;aspect-ratio:960/559;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;border-radius:20px;background:url(van.webp) center/contain no-repeat}
+.stage.live canvas{background:none}.stage canvas:active{cursor:grabbing}
+.hint{position:absolute;left:50%;bottom:0;transform:translateX(-50%);font-size:14px;font-weight:700;padding:6px 16px;border-radius:99px;background:#fff;color:var(--ink);pointer-events:none;opacity:0;transition:opacity .4s}
+.stage.live .hint{opacity:1}.stage.turned .hint{opacity:0}
+.unit{display:inline-flex;flex-direction:column;gap:6px;margin-bottom:20px;font-weight:700;font-size:15px}
+.unit select{-webkit-appearance:none;appearance:none;height:52px;min-width:250px;border:2px solid var(--maroon);border-radius:14px;color:var(--maroon);font:900 17px "Work Sans",Arial,sans-serif;padding:0 44px 0 16px;cursor:pointer;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%238d153a' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 16px center/14px}
+.deal{margin-top:20px;font-size:15px;line-height:1.5}.deal p+p{margin-top:8px}.deal .rate{color:var(--soft);font-size:14px}
+.pal{position:absolute;right:-1%;bottom:3%;height:52%;aspect-ratio:200/280;padding:0;border:0;background:none;cursor:pointer;opacity:0;transform:translateX(70%);transition:transform .8s cubic-bezier(.2,.9,.25,1.1),opacity .3s;-webkit-tap-highlight-color:transparent}
+.pal.here{opacity:1;transform:none}.pal i{position:absolute;inset:0;background:url(nalin-wave.webp) 0 0/1200% 100% no-repeat}.pal.wave i{animation:wave 1.05s steps(12) 3}@keyframes wave{to{background-position:109.0909% 0}}
+.pal .say{position:absolute;bottom:98%;right:8%;background:#fff;color:var(--ink);font:900 14px/1.25 "Work Sans",Arial,sans-serif;padding:9px 14px;border-radius:14px 14px 3px 14px;white-space:nowrap;opacity:0;transform:scale(.8);transform-origin:100% 100%;transition:.25s}.pal.talk .say{opacity:1;transform:none}
+.car h3{font-size:24px;color:var(--ink)}.price{font-size:20px;line-height:1;margin-top:10px;color:var(--maroon);white-space:nowrap}.price b{font-size:clamp(50px,5.4vw,74px);letter-spacing:-.045em;font-variant-numeric:tabular-nums lining-nums}
+.pax{margin-top:16px;font-weight:700}.car ul{margin:4px 0 24px}
+.picks{border:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.pick{position:relative;display:flex;align-items:center;gap:16px;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.55);border:2px solid transparent;cursor:pointer;transition:background-color .3s,border-color .3s}
+.pick input{z-index:1;position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick img{width:140px;height:72px;object-fit:contain;flex:none;transition:transform .35s cubic-bezier(.2,.8,.2,1)}.pick b,.pick small{display:block;line-height:1.25}.pick b{font-size:18px}.pick small{font-size:15px;font-weight:700}
+.pick:has(:checked){background:#fff;border-color:var(--maroon)}.pick:has(:checked) img{transform:translateX(-5px) scale(1.06)}.pick:has(:focus-visible){outline:3px solid var(--orange);outline-offset:3px}
+.real{margin-top:40px}.real h3{font-size:22px}
+.photos{display:flex;gap:12px;margin:14px calc(-1*var(--gut)) 0;padding:0 var(--gut) 6px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--gut);scrollbar-width:none}.photos::-webkit-scrollbar{display:none}
+.photos img{flex:none;width:auto;height:270px;border-radius:12px;scroll-snap-align:start}
+
+/* Route */
+#way{background:#0d6076;color:#fff;padding:76px 0 64px;overflow:clip}
+#way h2{color:#fff;margin-bottom:10px}.wayhead p{max-width:46ch}
+.land{position:relative;container-type:inline-size}.land>img{width:100%;aspect-ratio:1160/1310}
+.land>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.r0,.r1{fill:none;stroke-linecap:round;stroke-linejoin:round}.r0{stroke:#fff;stroke-opacity:.6;stroke-width:5;stroke-dasharray:1 12}.r1{stroke:#fff;stroke-width:9;filter:drop-shadow(0 2px 2px rgba(0,30,10,.55))}
+.dots circle{fill:#fff;stroke:var(--maroon);stroke-width:6;transition:r .25s}.dots .on{fill:var(--saffron)}
+.labels span{position:absolute;font:900 clamp(13px,3.6cqw,20px)/1 "Work Sans",Arial,sans-serif;white-space:nowrap;color:#fff;text-shadow:0 0 3px #06331c,0 0 6px #06331c,0 1px 10px #06331c;transform:translate(3.2cqw,-50%);transition:color .25s}
+.labels .l{transform:translate(calc(-100% - 3.2cqw),-50%)}.labels .b{transform:translate(-50%,2.8cqw)}.labels .t{transform:translate(-50%,-5.6cqw)}.labels .on{color:var(--saffron)}
+.rig{position:absolute;left:0;top:0;width:15cqw;aspect-ratio:1;margin:-8.2cqw 0 0 -7.5cqw;background-size:600% 400%;will-change:transform;cursor:grab;touch-action:none}
+.main{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:0 56px;max-width:1200px;margin:0 auto;padding-inline:var(--gut);align-items:center}
+.main .land{margin:-24px 0 -50px -60px;-webkit-mask:linear-gradient(transparent,#000 9%,#000 95%,transparent),linear-gradient(90deg,transparent,#000 14%,#000 90%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 9%,#000 95%,transparent) intersect,linear-gradient(90deg,transparent,#000 14%,#000 90%,transparent)}.wayhead{position:relative;z-index:1}
+.view{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#0a4c5e}.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s,transform 5s linear;transform:scale(1.02)}.view img.on{opacity:1;transform:scale(1.1)}
+.now{margin:18px 0 4px;min-height:62px}.now b{display:block;font:900 30px/1.1 "Work Sans",Arial,sans-serif;letter-spacing:-.02em}.now span{font-size:16px}
+.track{position:relative;height:76px}.tar{position:absolute;left:0;right:0;bottom:12px;height:20px;border-radius:99px;background:#22282b;overflow:hidden}.tar::before{content:"";position:absolute;inset:9px 12px;background:repeating-linear-gradient(90deg,#fff 0 12px,transparent 12px 24px);opacity:.75}
+.tar i{position:absolute;inset:0;transform-origin:0 50%;transform:scaleX(0);background:rgba(255,255,255,.3)}
+.track{touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}.track:active{cursor:grabbing}.track input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}.track:has(input:focus-visible) .tar{outline:3px solid #fff;outline-offset:3px}
+.toy{position:absolute;left:0;right:104px;bottom:18px;height:0;pointer-events:none}.toy img{position:absolute;left:0;bottom:0;width:104px;max-width:none;will-change:transform}
+.names{display:flex;justify-content:space-between;font-size:13px;font-weight:700;padding:0;gap:6px;text-align:center;line-height:1.2}.names li{flex:0 1 auto}.names li.on{color:var(--saffron)}
+#guide{background:var(--sand)}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center;max-width:1080px}.intro>.ph{aspect-ratio:4/5;border-radius:18px}.intro>.ph img{height:100%;object-fit:cover}
+.intro p{margin-bottom:14px}.intro h2{margin-bottom:18px}.intro .lead{font-size:21px;font-weight:700;line-height:1.4}.intro .btn{margin-top:8px}
+.ph{display:block;overflow:hidden}.js .ph img{clip-path:inset(0 0 100% 0);transform:scale(1.14);transition:clip-path .9s cubic-bezier(.2,.8,.2,1),transform 1.3s cubic-bezier(.2,.8,.2,1)}.js .ph.in img{clip-path:inset(0);transform:none}
+
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{text-decoration:none;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--green);color:#fff}
+.card img,.rev img{aspect-ratio:4/3;object-fit:cover}.rev .ph{border-radius:16px}.card div{padding:20px;display:flex;flex-direction:column;gap:6px;flex:1}.card h3{font-size:22px}.card p{font-size:16px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:14px}.row b{font-size:26px;white-space:nowrap}.card .btn{background:var(--saffron);color:#3a0716}
+.note{margin-top:22px}.note a,.asof a{text-underline-offset:3px}
+
+#review{background:#fff;overflow:clip}
+.stats{display:flex;flex-wrap:wrap;gap:18px 48px;align-items:center}.stats a,.stats p{text-decoration:none;font-size:15px;font-weight:700;line-height:1.35}
+.stats b{display:block;font-size:40px;line-height:1.1;color:var(--green)}.stats a{display:grid;grid-template-columns:auto auto;column-gap:14px;align-items:center}.stats a b{grid-row:span 2;font-size:72px;letter-spacing:-.04em}
+.stars{color:#c97a00;font-size:20px;letter-spacing:2px;align-self:end}.stats a span:last-child{align-self:start}
+.asof{font-size:14px;color:var(--soft);margin:14px 0 30px}
+.rev{position:relative;display:flex;flex-direction:column;text-decoration:none}.rev img{aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.src{position:absolute;top:12px;left:12px;width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center}.src svg{width:32px;height:32px;fill:#1877f2}
+.rev div{padding-top:18px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;flex:1}blockquote{font-size:22px;line-height:1.2;letter-spacing:-.01em;color:var(--maroon)}
+.rev p{font-size:16px}.rev p.nums{font-weight:700;color:var(--green)}.rev .who,.say .who{font-size:15px;color:var(--soft)}.rev .btn{margin-top:auto}.rev .who{margin-bottom:8px}
+.tapme{font-weight:700;margin-bottom:16px}
+.reel{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}.reel::-webkit-scrollbar{display:none}.reel ul{display:flex;gap:14px;width:max-content;padding:0 var(--gut)}
+.reel button{position:relative;display:block;width:296px;height:444px;padding:0;border:0;border-radius:18px;overflow:hidden;background:var(--green);color:#fff;text-align:left;cursor:pointer;font:inherit}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1);pointer-events:none}.reel button:hover img{transform:scale(1.05)}.reel button::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(0,24,20,.82) 52%,rgba(0,24,20,.92))}
+.reel .src{z-index:1}.reel .src svg{fill:#4285f4;width:24px;height:24px}.reel .src svg:has([href="#fb"]){fill:#1877f2;width:32px;height:32px}
+.cap{position:absolute;z-index:1;left:18px;right:18px;bottom:18px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}.cap .st,#rv .st{color:var(--saffron);letter-spacing:2px;font-size:16px;line-height:1}#rv .st{color:#c97a00;font-size:20px}
+.cap q{font:900 21px/1.18 "Work Sans",Arial,sans-serif;letter-spacing:-.01em;text-wrap:balance}.cap cite{font-style:normal;font-weight:700;font-size:15px}.cap em{font:800 14px/1 "Work Sans",Arial,sans-serif;background:#fff;color:var(--maroon);border-radius:99px;padding:9px 14px;margin-top:4px}
+.lanectl{margin-top:20px}.lanectl a{font-weight:700;text-underline-offset:4px}
+#rv .x{z-index:3;background:#fff;border-radius:50%;top:10px;right:10px}#rv{width:min(820px,94vw);padding:0;text-align:left;display:none;grid-template-columns:5fr 6fr}#rv[open]{display:grid}.rvp{position:relative;min-height:460px;background:var(--green)}.rvp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.from{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);border-radius:99px;padding:4px 12px;font-size:13px;font-weight:700}
+.rvt{padding:56px 28px 26px;display:flex;flex-direction:column;gap:14px;justify-content:center}.rvt blockquote{font-size:28px;line-height:1.15}.rvt .who{font-weight:700;color:var(--green)}.rvt .acts{justify-content:flex-start!important}.step{display:flex;gap:10px;margin-top:6px}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}.more a{display:flex;flex-direction:column;gap:2px;padding:18px 20px;border:2px solid var(--maroon);border-radius:14px;text-decoration:none;transition:background-color .2s,color .2s}.more b{font:900 19px/1.2 "Work Sans",Arial,sans-serif;color:var(--maroon)}.more a:hover{background:var(--maroon);color:#fff}.more a:hover b{color:#fff}
+#site{background:var(--sand)}.about{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center}.about img{border-radius:16px}.about p{margin-bottom:14px}figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+footer{background:var(--deep);color:#fff;border-top:6px solid var(--orange);padding:64px 0 40px}
+footer .w{display:grid;grid-template-columns:5fr 4fr 4fr;gap:36px 40px}footer h2{color:#fff;margin-bottom:14px}footer h3{margin-bottom:8px}footer .btn{margin-top:20px}
+footer div>p{font-size:15px;color:#bfe0dc}footer div>p a{display:block;color:#fff;font-size:17px;font-weight:700;padding:3px 0 11px;overflow-wrap:anywhere;text-underline-offset:4px}
+.social{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 26px;border-top:1px solid rgba(255,255,255,.25);padding-top:14px;font-weight:700}.social a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+
+dialog{margin:auto;width:min(460px,94vw);max-height:92vh;max-height:92dvh;overflow:auto;overscroll-behavior:contain;border:0;border-top:6px solid var(--saffron);border-radius:16px;padding:22px;text-align:center;color:var(--ink);background:#fff}
+dialog::backdrop{background:rgba(40,0,14,.65)}dialog h2{margin:0 34px 2px;font-size:22px}.days{font-weight:700;color:var(--green)}
+dialog .x{position:absolute;top:6px;right:6px;width:46px;height:46px;border:0;background:none;font-size:32px;line-height:1;cursor:pointer;color:var(--maroon)}
+dialog .rmap{margin:12px -22px 0;color:#fff}dialog .land>img{display:block}dialog .drive{background:#0d6076;padding:2px 18px 14px;text-align:left}dialog .names,dialog .view{display:none}dialog .now{margin:10px 0 0;min-height:0}dialog .now b{font-size:24px}dialog .track{height:66px}
+.vanline{font-size:15px;margin:16px 0 12px}dialog .acts{justify-content:center}
+
+@media(max-width:1000px){nav .w>a:not(.btn,.brand){display:none}.pick{gap:10px;padding:10px}.pick img{width:96px}.intro{gap:36px}.main{gap:0 24px}}
+@media(max-width:820px){
+section{padding:56px 0}nav .w{gap:10px}nav .brand{font-size:17px;gap:8px}.flag{width:28px}nav .btn{font-size:14px;padding:8px 14px}
+.hero{grid-template-columns:1fr}.shot{order:-1}.shot img{min-height:0;max-height:none;aspect-ratio:5/4;object-position:62% 40%}
+.copy{padding:26px var(--gut) 30px;gap:18px}.hero .acts .btn{min-height:54px;padding-inline:16px;flex:1 1 auto}
+.trust{display:grid;gap:0;padding-block:8px}.trust li{padding:9px 0}.trust li+li{border-top:1px solid #d9e6e4}
+#packages{padding:48px 0 48px}
+.show{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "stage" "picks" "info";grid-template-rows:none;gap:0}.head h2{margin-bottom:0}
+.stage{margin:0 calc(-1*var(--gut))}.stage canvas{border-radius:0}
+.picks{gap:8px;margin-top:12px}.pick{flex-direction:column;align-items:center;text-align:center;gap:4px;padding:8px 2px 10px;border-radius:12px}.pick img{width:94%;height:50px}.pick b{font-size:14px}.pick small{font-size:13px}
+.info{padding-top:22px}.unit{display:flex}.unit select{width:100%}.pal{height:50%;right:1%}.pal .say{font-size:13px;padding:7px 11px}.photos img{height:230px}.reel button{width:264px;height:396px}.more{grid-template-columns:1fr;gap:10px}#rv[open]{display:block}.rvp{min-height:0;aspect-ratio:1/1}.rvp img{object-position:50% 30%}.rvt{padding:18px 20px 22px;gap:10px}.rvt blockquote{font-size:23px}.price b{font-size:min(60px,15vw)}.car .btn{width:100%;min-height:54px}
+#way{padding:52px 0 36px}.main{display:block;padding:0}.main .land{margin:-14px 0 0;-webkit-mask:linear-gradient(transparent,#000 9%,#000 97%,transparent);mask:linear-gradient(transparent,#000 9%,#000 97%,transparent)}
+.main .drive{position:relative;padding:0 var(--gut);margin-top:-6px}.main .view{position:absolute;right:12px;top:0;width:37%;transform:translateY(calc(-112.93vw + 42px));border-radius:12px;border:3px solid #fff}.now{margin-top:0}.now b{font-size:28px}.main .names{display:none}
+.conv,.about,.intro{grid-template-columns:1fr;gap:24px}.intro{text-align:center;justify-items:center}.intro>.ph{width:100%;max-width:420px}.about figure{order:2}.fx{text-align:left}
+#trips{padding-bottom:48px}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1*var(--gut));padding:0 var(--gut) 8px;scroll-padding-inline:var(--gut);-webkit-overflow-scrolling:touch;scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
+.card,.rev{flex:0 0 82%;scroll-snap-align:start}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 14px;align-items:start}.stats a{grid-column:1/-1;justify-content:start}.stats b{font-size:32px}.stats p{font-size:14px}
+dialog{padding-top:16px}dialog h2{font-size:19px}.vanline{font-size:14px;margin:12px 0 10px}dialog .rmap{margin-top:8px}dialog .rmap{overflow:hidden}dialog .land{margin-top:-11%}
+footer .w{grid-template-columns:1fr}footer .btn{width:100%}
+}
+@media(max-width:350px){nav .brand{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.js .ph img{clip-path:none;transform:none}}
+
+#rv .from{top:12px;bottom:auto;left:12px;right:auto}
+.rvp img[src*="falls"]{object-position:50% 100%}
+
+.shot{cursor:pointer}.shot img{position:absolute;inset:0;width:100%;opacity:0;transition:opacity 1.1s}.shot img:first-child{position:relative}.shot img.on{opacity:1}
+.pips{position:absolute;left:0;right:0;bottom:14px;margin:0;display:flex;justify-content:center;gap:8px;z-index:1}.pips i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.6);box-shadow:0 0 3px rgba(0,0,0,.5);transition:transform .3s,background .3s}.pips i.on{background:var(--gold,#ffbe29);transform:scale(1.35)}
+.mine{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:18px}.mine a:not(.btn){font-weight:700;text-underline-offset:4px;padding:8px 0}
+
+.duo{position:relative;padding:0 0 56px;width:100%}.duo .ph{display:block;aspect-ratio:4/5;border-radius:18px;overflow:hidden;width:88%}.duo .ph img{width:100%;height:100%;object-fit:cover}.duo .two{position:absolute;right:0;bottom:0;width:56%;height:auto;border-radius:14px;border:5px solid var(--sand)}
+@media(max-width:760px){.duo{max-width:420px;margin:auto;text-align:left;padding-bottom:40px}}
+
+.rhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 40px;margin-bottom:26px}.rhead h2{margin:0}
+.score{display:flex;align-items:center;gap:14px;color:var(--ink);text-decoration:none;font-weight:700}.score>b{font:900 54px/1 "Work Sans",Arial,sans-serif;color:var(--green)}.score>span{display:block;line-height:1.35}.score .stars{display:block;font-size:22px;letter-spacing:2px;color:#c77a00;line-height:1.1}
+.big{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);background:var(--green);color:#fff;border-radius:20px;overflow:hidden;text-decoration:none}.big .ph{display:block;min-height:400px;position:relative;overflow:hidden}.big .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.big>div{padding:36px 38px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}.big p{margin:0}.big .src{position:static;width:44px;height:44px;border-radius:50%;background:#fff;color:#1877f2;display:grid;place-items:center}.big .src svg{width:28px;height:28px;fill:currentColor}
+.big blockquote{margin:0;font:900 clamp(26px,2.8vw,36px)/1.14 "Work Sans",Arial,sans-serif;color:#fff}.big .who{font-weight:700;color:#fff}.big .nums{color:#fff;font-size:16px}.big .nums b{color:var(--saffron);font-size:20px}.big .btn{background:var(--saffron);color:var(--ink);font-style:normal;margin-top:6px}
+#review .tapme{margin-top:30px}
+@media(max-width:760px){.big{grid-template-columns:1fr}.big .ph{min-height:0;aspect-ratio:4/3}.big>div{padding:22px 20px 26px}.rhead{margin-bottom:18px}}
+
+.reel button img{transform-origin:50% 100%;height:88%;bottom:auto}
+.reel button{background:#00181a}
+.tapme small{display:block;font-weight:500;font-size:15px;color:var(--soft);margin-top:2px}
+
+.rmap{--van:104px}.toy{right:var(--van)}.toy img{width:var(--van)}
+.names{display:block;position:relative;height:30px;margin:0;list-style:none}.names li{position:absolute;top:0;left:calc(var(--van)/2 + var(--u)*(100% - var(--van)));transform:translateX(-50%);white-space:nowrap}
+.names li::before{content:"";position:absolute;left:50%;top:-27px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#fff;border:3px solid var(--maroon);box-sizing:border-box;pointer-events:none}.names li.on::before{background:var(--saffron)}.toy{z-index:2}.names{z-index:1;pointer-events:none}
+.tar{z-index:0}
+@media(min-width:761px){.main{grid-template-rows:auto auto auto auto}.main .land{grid-row:1/3;grid-column:1;margin-bottom:-20px}.main .drive{display:contents}.main .view{grid-column:2;grid-row:1;align-self:end}.main .now{grid-column:2;grid-row:2;align-self:start}.main .track{grid-column:1/-1;grid-row:3;margin-top:18px}.main .names{grid-column:1/-1;grid-row:4;font-size:15px;margin-top:4px}.main .names li::before{top:-31px}}
+@media(max-width:760px){.rmap{--van:76px}.main .names{display:block;height:0}.main .names span,dialog .names span{display:none}.main .drive{padding-inline:12px}.main .now{padding-inline:calc(var(--gut) - 12px)}.names li::before{top:-29px}}
+dialog .names{display:block;height:0}dialog .names span{display:none}dialog .rmap{--van:76px}dialog .names li::before{top:-29px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="fb" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol><symbol id="gg" viewBox="0 0 24 24"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></symbol></svg>
+<nav><div class="w"><a class="brand" href="#top"><img class="flag" src="flag.svg" alt="Flag of Sri Lanka" width="34" height="26">Kuruma Lanka Tours</a><a href="#guide">About</a><a href="#review">Reviews</a><a href="#packages">Packages</a><a href="#trips">Trips</a><a class="btn" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20plan%20a%20trip%20in%20Sri%20Lanka.%20My%20dates%20are%3A%20">WhatsApp me</a></div><div class="ride"><button type="button" aria-label="Drag the tuk-tuk to move through the page"><img src="tuktuk.webp" alt="" width="180" height="133"></button></div></nav>
+<header class="hero" id="top"><div class="copy"><h1>Sri Lanka<span>Private tours with your own driver</span></h1><p>Hi, I'm Nalin. Tell me your dates and where you want to go.</p>
+<div class="acts"><a class="btn gold" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20plan%20a%20trip%20in%20Sri%20Lanka.%20My%20dates%20are%3A%20">Message me on WhatsApp</a><a class="btn ghost" href="#packages">See prices</a></div></div>
+<div class="shot"><img src="hero-group.jpg" alt="Nalin with two guests on a beach in Sri Lanka" width="1500" height="1122" fetchpriority="high" class="on"><p class="pips" aria-hidden="true"></p></div></header>
+<ul class="trust w"><li>Authorised tourist chauffeur (NTDA member)</li><li>No advance payment</li><li>Small car, sedan or van</li><li>Tolls, parking, driver's food and room included</li></ul>
+
+<section id="guide"><div class="w intro"><div class="duo"><span class="ph"><img loading="lazy" src="nalin-bridge.jpg" alt="Nalin sitting on the Nine Arch Bridge in Ella with a train behind him" width="600" height="750"></span><img class="two" loading="lazy" src="nalin-coast.jpg" alt="Nalin with three guests on a wooden jetty, near the stilt fishermen" width="800" height="600"></div><div><h2>Meet Nalin, Your Driver</h2>
+<p class="lead">Hi, I'm Nalin. I run Kuruma Lanka Tours and I'd love to show you my country.</p>
+<p>I speak English and Japanese. Kuruma is the Japanese word for car.</p>
+<p>On the road I look out for wildlife, stop when you want a photo, and show you which fruit to try from the roadside stalls. I can also plan your route with you, call ahead to your hotels and arrange a safari.</p>
+<p>I'm an authorised tourist chauffeur and NTDA member, registered with the Sri Lanka Tourism Development Authority (<span class="nb">SLTDA/TD/CAVA/4210-0</span>). I drive myself, and sometimes another driver takes the trip.</p>
+<a class="btn" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20plan%20a%20trip%20in%20Sri%20Lanka.%20My%20dates%20are%3A%20">Message me on WhatsApp</a></div></div></section>
+
+<section id="review"><div class="w"><div class="rhead"><h2>Reviews from travellers</h2><a class="score" href="https://maps.app.goo.gl/qHYUf55HuxUiVaUCA"><b>5.0</b><span><span class="stars" aria-hidden="true">★★★★★</span>30 Google reviews</span></a></div>
+<a class="big" href="https://www.facebook.com/share/p/1GCe5PWR3c/"><span class="ph"><img src="alina.jpg" alt="Nalin with Alina and her friend, drinking from king coconuts" loading="lazy" width="720" height="540"></span><div><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fb"/></svg></span><blockquote>“I can’t imagine our trip without him.”</blockquote><p class="who">Alina Moldovan, Facebook, December 2025</p><p>Two friends who arrived with no plan. I helped them make one, and then we changed it three more times.</p><p class="nums"><b>7.2K</b> reactions, <b>351</b> comments and <b>141</b> shares</p><em class="btn">Read Alina's post</em></div></a>
+<p class="tapme">More reviews. Tap a photo to read one.<small>The photos show Nalin with guests from different trips, not always the person who wrote the review.</small></p></div>
+<div class="reel" role="region" aria-label="Traveller reviews. Tap a photo to read one." tabindex="0"><ul><li><button type="button" data-rv="0"><img src="g-train.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>Great driver, kind and went above and beyond.</q><cite>David Cummins</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="1"><img src="v-klemen.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fb"/></svg></span><span class="cap"><q>Nalin felt like a member of our family.</q><cite>Klemen Kani</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="2"><img src="g-garden.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>Nalin is a trustworthy driver.</q><cite>Nicole El Haddad</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="3"><img src="g-fall.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fb"/></svg></span><span class="cap"><q>We honestly couldn’t have asked for a better driver.</q><cite>Ann Churchley</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="4"><img src="g-jeep.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>Never pushy or salesy.</q><cite>Anita Taylor</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="5"><img src="g-kandy.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>He was like a member of the family</q><cite>Danijel Lorbek</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="6"><img src="g-safari.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>Extremely helpful, reliable and trustworthy</q><cite>Sunil Kunnath</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="7"><img src="g-stop.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>Fair price and amazing driver!</q><cite>Jamila Pamintuan</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="8"><img src="g-temple.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>10/10 experience</q><cite>Hannah Massie</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="9"><img src="g-friends.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>It felt like we were on a road trip with a friend</q><cite>Tamara Kocbek</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="10"><img src="g-car.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>Meeting Nalin was absolutely the right decision!</q><cite>Arnau López, translated</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="11"><img src="g-cafe.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>We were sad to say goodbye</q><cite>Aziza Williams</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="12"><img src="g-sun.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>I would definitely book with you again next time.</q><cite>Kana M, translated</cite><em>Read review</em></span></button></li><li><button type="button" data-rv="13"><img src="g-lunch.jpg" alt="" loading="lazy" width="504" height="756"><span class="src"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gg"/></svg></span><span class="cap"><span class="st" role="img" aria-label="5 stars">★★★★★</span><q>He truly made our experience unforgettable!</q><cite>Mary Semer</cite><em>Read review</em></span></button></li></ul></div>
+<p class="w lanectl"><a href="https://maps.app.goo.gl/qHYUf55HuxUiVaUCA">Read all 30 on Google</a></p></section>
+
+<section id="packages">
+<div class="w show">
+<div class="head"><h2>8 days around Sri Lanka. Pick your ride.</h2></div>
+<div class="stage"><canvas id="stage" width="900" height="524" tabindex="0" role="img" aria-label="Toyota KDH van. Use the left and right arrow keys to turn it."></canvas><p class="hint">Drag to turn</p><button type="button" class="pal" aria-label="Little Nalin, waving. Tap to say hello."><span class="say">Hi, I'm Nalin!</span><i></i></button></div>
+<fieldset class="picks"><legend class="sr">Choose a vehicle</legend><label class="pick"><input type="radio" name="car" value="small"><img src="small-thumb.webp" alt="" width="320" height="150"><span><b>Small car</b><small data-lkr="120000">120,000 LKR</small></span></label><label class="pick"><input type="radio" name="car" value="sedan"><img src="sedan-thumb.webp" alt="" width="320" height="150"><span><b>Sedan car</b><small data-lkr="135000">135,000 LKR</small></span></label><label class="pick"><input type="radio" name="car" value="van" checked><img src="van-thumb.webp" alt="" width="320" height="150"><span><b>KDH van</b><small data-lkr="210000">210,000 LKR</small></span></label></fieldset>
+<div class="info"><label class="unit"><span>Show prices in</span><select id="unit"><option value="LKR">LKR, Sri Lankan rupees</option><option value="USD">USD, US dollars</option><option value="EUR">EUR, Euros</option><option value="GBP">GBP, British pounds</option><option value="INR">INR, Indian rupees</option><option value="CNY">CNY, Chinese yuan</option><option value="CAD">CAD, Canadian dollars</option><option value="CHF">CHF, Swiss francs</option><option value="JPY">JPY, Japanese yen</option></select></label><div aria-live="polite"><article class="car" data-car="small" hidden><h3>Small car</h3><p class="price"><b data-big="120000">120,000</b> <span data-code>LKR</span></p><p class="pax">For the 8 days, for 2 to 3 passengers</p><ul><li>Budget friendly</li><li>Air conditioned</li><li>Driver included</li></ul><a class="btn" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%27m%20interested%20in%20the%208%20day%20package%20with%20the%20small%20car.%20My%20dates%20are%3A%20">Ask about the small car</a></article><article class="car" data-car="sedan" hidden><h3>Sedan car</h3><p class="price"><b data-big="135000">135,000</b> <span data-code>LKR</span></p><p class="pax">For the 8 days, for 3 to 4 passengers</p><ul><li>Spacious comfort</li><li>Air conditioned</li><li>Driver included</li></ul><a class="btn" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%27m%20interested%20in%20the%208%20day%20package%20with%20the%20sedan.%20My%20dates%20are%3A%20">Ask about the sedan</a></article><article class="car" data-car="van"><h3>Toyota KDH van</h3><p class="price"><b data-big="210000">210,000</b> <span data-code>LKR</span></p><p class="pax">For the 8 days, for up to 7 passengers</p><ul><li>Luxury seating, air conditioned</li><li>Driver included</li><li>High roof van for 10 also available</li></ul><a class="btn" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%27m%20interested%20in%20the%208%20day%20package%20with%20the%20Toyota%20KDH%20van.%20My%20dates%20are%3A%20">Ask about the van</a></article></div><div class="deal"><p><b>A little negotiable.</b> Message me your dates and we can talk.</p><p><b>No hidden charges.</b> My food and room, highway tolls, parking and waiting time are all in the price.</p><p class="rate" hidden></p></div></div>
+</div>
+<div class="w real"><h3>The real one</h3><div class="photos"></div></div>
+</section>
+
+<section id="way"><div class="w wayhead"><h2>Ride along</h2><p>The basic package, 7 nights and 8 days. Drag the vehicle, or let it drive itself.</p></div><div class="rmap main"><div class="land"><img src="map.webp" alt="Relief map of Sri Lanka with the route drawn on it" width="1160" height="1310" loading="lazy"><svg viewBox="0 0 1000 1129.3" aria-hidden="true"><path class="r0"/><path class="r1"/><g class="dots"></g></svg><div class="labels"></div><div class="rig" aria-hidden="true"></div></div>
+<div class="drive"><div class="view" aria-hidden="true"></div><p class="now"><b></b><span></span></p><div class="track"><div class="tar"><i></i></div><input type="range" min="0" max="1000" value="0" step="1" aria-label="Drag along the route"><div class="toy" aria-hidden="true"><img alt=""></div></div><ol class="names"></ol></div></div></section>
+
+<section id="trips"><div class="w"><h2>Pick your trip</h2><div class="strip"><a class="card" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%27m%20interested%20in%20the%203%20day%20trip.%20My%20dates%20are%3A%20" data-route="0,1,2" data-days="3 days" data-title="Sigiriya and Kandy"><span class="ph"><img src="trip-sigiriya.jpg" alt="Nalin with three guests near Sigiriya rock" loading="lazy" style="object-position:50% 50%" width="800" height="600"></span><div><h3>Sigiriya and Kandy</h3><p>The rock fortress, then the hill capital.</p><span class="row"><b>3 days</b><em class="btn">See the route</em></span></div></a><a class="card" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%27m%20interested%20in%20the%205%20day%20trip.%20My%20dates%20are%3A%20" data-route="0,1,2,3" data-days="5 days" data-title="Kandy and hill country"><span class="ph"><img src="trip-hills.jpg" alt="Nalin with three guests in the tea hills" loading="lazy" style="object-position:50% 50%" width="800" height="600"></span><div><h3>Kandy and hill country</h3><p>Sigiriya, Kandy and Ella, with the Nine Arch Bridge.</p><span class="row"><b>5 days</b><em class="btn">See the route</em></span></div></a><a class="card" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%27m%20interested%20in%20the%207%20day%20trip.%20My%20dates%20are%3A%20" data-route="0,1,2,3,4,5" data-days="7 days" data-title="Hills, safari and coast"><span class="ph"><img src="trip-coast.jpg" alt="Nalin with two guests in a safari jeep" loading="lazy" style="object-position:50% 50%" width="800" height="600"></span><div><h3>Hills, safari and coast</h3><p>Sigiriya, Kandy, Ella, Yala and Galle.</p><span class="row"><b>7 days</b><em class="btn">See the route</em></span></div></a></div><div class="more"><a href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%27m%20interested%20in%20a%20one%20or%20two%20day%20tour.%20My%20dates%20are%3A%20"><b>1 or 2 days</b><span>A short tour when time is tight</span></a><a href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%27m%20interested%20in%20an%20airport%20transfer.%20My%20dates%20are%3A%20"><b>Airport transfer</b><span>Pick up or drop off, any hour</span></a><a href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%27m%20interested%20in%20a%20custom%20trip.%20My%20dates%20are%3A%20"><b>Custom trip</b><span>Tell me where, and I'll plan it with you</span></a></div></div></section>
+
+<section id="site"><div class="w about"><figure><img src="patrick.jpg" alt="Patrick circled on the far left and Nalin circled in the middle, with friends at the airport in Sri Lanka" loading="lazy" width="1400" height="1021"><figcaption>Us just after landing at Colombo airport.</figcaption></figure><div><h2>Who runs this website</h2><p>I'm Patrick, an Australian traveller from Melbourne. Four of us toured through Nalin in November 2026 with his driver Wiji, and Wiji and the vehicle were amazing.</p><p>I built this site for Nalin for free, so more travellers can find him. Bookings and payments go straight to him, not through me.</p><p>Feel free to message me if you have any more questions.</p><p class="mine"><a class="btn line" href="https://wa.me/61420682616?text=Hi%20Patrick%2C%20I%20saw%20your%20note%20on%20Nalin%27s%20website%20and%20I%20have%20a%20question%3A%20">WhatsApp Patrick</a><a href="mailto:patrickpan317@gmail.com">patrickpan317@gmail.com</a></p></div></div></section>
+
+<footer><div class="w"><div><h2>Plan your trip</h2><p>All bookings and payments are arranged directly with Nalin.</p><a class="btn gold" href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20plan%20a%20trip%20in%20Sri%20Lanka.%20My%20dates%20are%3A%20">Message me on WhatsApp</a></div>
+<div><h3>Nalin</h3><p>WhatsApp or phone<a href="https://wa.me/94763569342?text=Hello%20Nalin%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20plan%20a%20trip%20in%20Sri%20Lanka.%20My%20dates%20are%3A%20">+94 76 356 9342</a></p><p>Email<a href="mailto:nalinekanayake200@gmail.com">nalinekanayake200@gmail.com</a></p></div>
+<div><h3>Minushi, coordinator</h3><p>WhatsApp<a href="https://wa.me/94716964526">+94 71 696 4526</a></p><p>Email<a href="mailto:minushijayathilaka266@gmail.com">minushijayathilaka266@gmail.com</a></p></div>
+<p class="social"><a href="https://www.instagram.com/kuruma.lanka.tours.and.taxi">Instagram</a><a href="https://www.facebook.com/KurumaLankaTours">Facebook</a><a href="https://www.youtube.com/@NalinsNotes">YouTube</a><a href="https://www.tiktok.com/@kuruma.lk">TikTok</a></p></div></footer>
+
+<dialog id="rv" aria-labelledby="rvq"><button class="x" aria-label="Close">×</button><div class="rvp"><img alt=""><p class="from"></p></div><div class="rvt"><p class="st" role="img" aria-label="5 stars">★★★★★</p><blockquote id="rvq"></blockquote><p class="sum"></p><p class="who"></p><div class="acts"><a class="btn go"></a></div><div class="step"><button type="button" class="btn line" data-go="-1">Previous</button><button type="button" class="btn line" data-go="1">Next</button></div></div></dialog>
+<dialog id="route" aria-labelledby="rt"><button class="x" aria-label="Close">×</button><h2 id="rt"></h2><p class="days"></p><div class="rmap mini"><div class="land"><img src="map.webp" alt="Relief map of Sri Lanka with the route drawn on it" width="1160" height="1310" loading="lazy"><svg viewBox="0 0 1000 1129.3" aria-hidden="true"><path class="r0"/><path class="r1"/><g class="dots"></g></svg><div class="labels"></div><div class="rig" aria-hidden="true"></div></div>
+<div class="drive"><p class="now"><b></b><span></span></p><div class="track"><div class="tar"><i></i></div><input type="range" min="0" max="1000" value="0" step="1" aria-label="Drag along the route"><div class="toy" aria-hidden="true"><img alt=""></div></div><ol class="names"></ol></div></div><p class="vanline">A rough route. I'll shape it around your dates.</p><a class="btn go">Ask me on WhatsApp</a></dialog>
+<script>
+(() => {
+const $ = s => document.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const show = (n, d = 0) => n.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+const seen = (el, fn, opt) => { const o = new IntersectionObserver(e => fn(e[e.length - 1].isIntersecting, o), opt); o.observe(el); return o; };
+const ease = t => 1 - Math.pow(1 - t, 3);
+function tween(ms, step, done) {
+  if (calm.matches) { step(1); done && done(); return () => {}; }
+  let id, t0; const f = t => { t0 ??= t; const k = Math.min(1, (t - t0) / ms); step(k); if (k < 1) id = requestAnimationFrame(f); else done && done(); };
+  id = requestAnimationFrame(f); return () => cancelAnimationFrame(id);
+}
+
+/* ---------- prices in the visitor's currency ----------
+   LKR per unit. Live daily rates when the site can reach them, otherwise these saved ones from late December 2026. */
+let FX = { USD: 333.91, EUR: 353.83, GBP: 424.01, INR: 3.564, CNY: 47.58, CAD: 231.22, CHF: 385.29, JPY: 2.0545 };
+const SIGN = { USD: '$', EUR: '€', GBP: '£', INR: '₹', CNY: '¥', CAD: '$', CHF: '', JPY: '¥', LKR: '' };
+let day = 'late December 2026', live = false, unit = 'LKR';
+const rate = $('.rate'), pickUnit = $('#unit'), inUnit = n => unit === 'LKR' ? n : n / FX[unit], shown = new WeakMap();
+function prices(roll) {
+  $$('[data-lkr]').forEach(e => e.textContent = `${SIGN[unit]}${show(inUnit(+e.dataset.lkr))} ${unit}`);
+  $$('[data-big]').forEach(e => {
+    const to = inUnit(+e.dataset.big), from = shown.get(e) ?? to; shown.set(e, to); e._stop && e._stop();
+    const put = v => e.textContent = SIGN[unit] + show(v);
+    if (roll && !e.closest('[hidden]')) e._stop = tween(650, k => put(from + (to - from) * ease(k))); else put(to);
+  });
+  $$('[data-code]').forEach(e => e.textContent = unit);
+  rate.hidden = unit === 'LKR';
+  if (unit !== 'LKR') {
+    rate.textContent = `About. 1 ${unit} = ${show(FX[unit], 2)} LKR, ${live ? 'updated' : 'rate from'} ${day}. `;
+    if (live) { const a = document.createElement('a'); a.href = 'https://www.exchangerate-api.com'; a.textContent = 'Rates By Exchange Rate API'; rate.append(a); }
+  }
+}
+pickUnit.addEventListener('change', () => { unit = pickUnit.value; prices(true); });
+function useRates(d) {
+  const u = d.rates.LKR, n = {}; for (const c in FX) n[c] = u / d.rates[c];
+  if (!(u > 50) || Object.values(n).some(v => !(v > 0) || !isFinite(v))) return;
+  FX = n; live = true; day = new Date(d.at * 1000).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' }); prices();
+}
+(async () => {
+  try { const s = JSON.parse(localStorage.getItem('klt-fx3')); if (s && Date.now() - s.t < 432e5) return useRates(s.d); } catch (_) {}
+  try {
+    const r = await fetch('https://open.er-api.com/v6/latest/USD'); if (!r.ok) return; const j = await r.json(); if (j.result !== 'success') return;
+    const d = { at: j.time_last_update_unix, rates: { LKR: j.rates.LKR } }; for (const c in FX) d.rates[c] = j.rates[c];
+    useRates(d); try { localStorage.setItem('klt-fx3', JSON.stringify({ t: Date.now(), d })); } catch (_) {}
+  } catch (_) { /* keep the saved rates */ }
+})();
+
+/* ---------- the vehicle stage: 36 studio pictures per vehicle, turned by dragging ---------- */
+const stage = $('.stage'), cv = $('#stage'), cx = cv.getContext('2d'), N = 36, CW = cv.width, CH = cv.height;
+const order = ['small', 'sedan', 'van'], names = { small: 'Red small car', sedan: 'White sedan', van: 'Toyota KDH van' };
+const photos = {
+  small: [['small-outside.jpg', 'Red small car from the front'], ['small-seats.jpg', 'Back seats of the small car'], ['small-boot.jpg', 'Two big suitcases in the boot of the small car'], ['small-guests.jpg', 'Nalin and two guests beside the red car'], ['small-inside.jpg', 'Nalin and two guests inside the car']],
+  sedan: [['sedan-outside.jpg', 'White sedan parked on paving'], ['sedan-seats.jpg', 'Back seats of the sedan'], ['sedan-front.jpg', 'Front seats and steering wheel'], ['sedan-seats2.jpg', 'Folding back seats'], ['sedan-boot.jpg', 'Boot space']],
+  van: [['van-outside.jpg', 'Toyota KDH van parked under a tree'], ['van-seats2.jpg', 'Sliding door open, showing the seats'], ['van-seats.jpg', 'Seats inside the van'], ['van-cab.jpg', 'Driver seat and roof air vents']]
+};
+const load = {}, frames = {}, still = {};
+const script = src => load[src] = load[src] || new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => { delete load[src]; s.remove(); no(); }; document.head.append(s); });
+const pic = src => { const i = new Image(); i.decoding = 'async'; i.src = src; return i; };
+function spin(id) {
+  still[id] = still[id] || pic(id + '.webp');
+  return script(`spin-${id}.js`).then(() => { frames[id] = frames[id] || window.KLT_SPIN[id].map(b => pic('data:image/webp;base64,' + b)); return Promise.all(frames[id].map(i => i.decode().catch(() => {}))); });
+}
+let on = 'van', pos = 0, vel = 0, raf = 0, last = 0, vis = false, drive = null, auto = 0, want = null, ready = false;
+const frame = (id, p) => { const k = ((Math.round(p) % N) + N) % N, f = frames[id] && frames[id][k]; return f && f.complete && f.naturalWidth ? f : still[id]; };
+function paint() {
+  cx.clearRect(0, 0, CW, CH);
+  const put = (id, p, dx) => { const f = frame(id, p); if (f && f.complete && f.naturalWidth) cx.drawImage(f, dx, 0, CW, CH); };
+  if (drive) { const k = drive.k; put(drive.out, drive.p, -drive.dir * k * k * CW * 1.05); put(on, pos, drive.dir * (1 - ease(k)) * CW * 1.05); } else put(on, pos, 0);
+}
+function tick(t) {
+  raf = 0; const dt = Math.min(50, t - last || 16); last = t; let busy = false;
+  if (drive) { drive.k += dt / 850; if (drive.k >= 1) drive = null; busy = true; }
+  if (auto > 0 && !drive) { const s = Math.min(auto, dt * .0092 * Math.min(1, .25 + auto / 8)); pos += s; auto -= s; if (auto < .02) { pos = Math.round(pos); auto = 0; } busy = true; }
+  if (Math.abs(vel) > .0008) { pos += vel * dt; vel *= Math.pow(.9955, dt); busy = true; }
+  paint(); if (busy && vis) ask();
+}
+function ask() { if (!raf && vis) raf = requestAnimationFrame(tick); }
+async function park(id, dir) {
+  want = id; const old = on; still[id] = still[id] || pic(id + '.webp'); on = id;
+  try { await still[id].decode(); } catch (_) {}
+  if (want !== id) return;
+  if (ready && old !== id && !calm.matches) drive = { out: old, p: pos, dir, k: 0 }; else drive = null;
+  vel = 0; auto = 0; pos = 0; ready = true; cv.style.backgroundImage = 'none'; stage.classList.add('live'); last = performance.now(); paint(); ask();
+  try { await spin(id); } catch (_) { return; }
+  if (want !== id) return;
+  if (!calm.matches) auto = N; last = performance.now(); ask();
+}
+let drag = null;
+cv.addEventListener('pointerdown', e => { if (e.button) return; drag = { id: e.pointerId, x: e.clientX, t: e.timeStamp, v: 0 }; vel = 0; auto = 0; try { cv.setPointerCapture(e.pointerId); } catch (_) {} });
+cv.addEventListener('pointermove', e => {
+  if (!drag || e.pointerId !== drag.id) return; const d = (e.clientX - drag.x) / Math.max(300, cv.clientWidth) * N * .95, dt = Math.max(1, e.timeStamp - drag.t);
+  pos += d; drag.v = drag.v * .5 + d / dt * .5; drag.x = e.clientX; drag.t = e.timeStamp; stage.classList.add('turned'); ask();
+});
+const up = e => { if (!drag || e.pointerId !== drag.id) return; if (e.timeStamp - drag.t < 90 && !calm.matches) vel = Math.max(-.07, Math.min(.07, drag.v)); drag = null; last = performance.now(); ask(); };
+cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+cv.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); auto = 0; vel = 0; pos = Math.round(pos) + d; stage.classList.add('turned'); ask(); } });
+seen(cv, v => { vis = v; if (v) { last = performance.now(); ask(); } });
+function pick(id) {
+  const dir = order.indexOf(id) > order.indexOf(on) ? 1 : -1;
+  cv.setAttribute('aria-label', names[id] + '. Use the left and right arrow keys to turn it.'); if (!ready) cv.style.backgroundImage = `url(${id}.webp)`;
+  $$('.car').forEach(c => c.hidden = c.dataset.car !== id);
+  $('.photos').replaceChildren(...photos[id].map(p => Object.assign(new Image(), { loading: 'lazy', src: p[0], alt: p[1] }))); $('.photos').scrollLeft = 0;
+  if (near) park(id, dir); else on = id;
+  maps.forEach(m => m.skin(id)); if (near && greeted) hello();
+}
+let near = false; const maps = [], ride = $('.ride img');
+
+/* little Nalin beside the vehicle: walks in, waves, says hello when tapped */
+const pal = $('.pal'), line = ["Hi, I'm Nalin!", 'Drag the car to turn it.', 'Ask me anything on WhatsApp.']; let nth = 0, palT = 0;
+function hello(tap) {
+  if (tap) nth = (nth + 1) % line.length; else nth = 0; pal.querySelector('.say').textContent = line[nth];
+  pal.classList.remove('wave', 'talk'); void pal.offsetWidth; pal.classList.add('here', 'wave', 'talk'); clearTimeout(palT); palT = setTimeout(() => pal.classList.remove('talk'), 3600);
+}
+pal.addEventListener('click', () => hello(true));
+let greeted = false; seen(stage, v => { if (v && !greeted) { greeted = true; setTimeout(() => hello(), calm.matches ? 0 : 900); } }, { threshold: .6 });
+
+/* ---------- route: relief map, vehicle drives itself, drag to take over ---------- */
+const LEG = {"0-1":[239.0,734.6,249.2,727.5,259.6,722.8,270.1,717.7,280.8,710.8,291.4,707.6,302.2,703.4,312.8,699.5,323.4,694.6,333.9,690.1,344.3,684.4,354.4,679.1,364.3,673.9,373.9,668.1,383.2,663.5,392.1,657.2,400.6,653.3,409.6,645.2,418.3,636.9,426.8,628.5,434.9,619.6,442.7,612.1,450.3,603.9,457.5,597.3,464.6,588.2,471.4,580.2,477.9,574.6,484.2,567.7,490.4,560.7,496.3,555.1,505.9,547.3,514.7,541.5,523.0,537.7,531.6,533.1],"1-2":[531.6,533.1,522.2,537.5,512.6,540.9,503.6,546.5,496.3,555.1,493.0,562.2,490.5,569.6,488.8,578.1,487.6,588.1,486.9,597.7,486.5,607.1,486.5,618.0,486.7,628.3,486.9,637.6,487.1,645.7,487.2,652.4,487.6,662.2,488.4,669.0,489.4,675.7,490.6,682.0,491.6,688.5],"2-6":[491.6,688.5,485.0,694.9,477.5,705.1,471.8,713.1,470.4,721.6,475.9,734.6,486.4,739.8,498.8,749.6,509.7,749.9,517.9,755.7,525.6,759.1,533.3,764.3,541.0,775.3],"6-3":[541.0,775.3,552.2,782.2,563.7,783.7,574.7,783.3,584.7,789.8,591.9,786.3,598.4,793.1,604.5,794.7,610.5,794.9,615.4,793.6,620.2,792.5,624.9,789.8,629.7,787.3],"3-4":[629.7,787.3,634.6,796.4,639.7,813.0,644.5,829.8,648.5,839.3,650.3,848.3,651.0,859.9,651.2,869.3,651.1,881.3,651.3,894.5,652.1,905.4,654.1,915.5,657.6,925.0,664.7,936.1,673.8,946.7,684.1,954.4,694.6,960.3,704.6,964.1,714.3,962.7,723.9,956.8,733.6,950.2,743.2,943.4],"4-7":[743.2,943.4,733.6,948.9,724.1,953.0,714.5,959.0,704.6,964.1,696.3,971.1,688.2,977.4,680.0,986.3,671.2,995.0,661.6,1001.4,650.8,1007.8,641.1,1012.6,630.4,1016.8,619.0,1020.4,607.1,1022.9,594.8,1025.4,582.3,1027.8,569.7,1029.0,557.2,1031.2,545.0,1032.9,532.6,1033.9,520.1,1035.8,507.5,1038.0,494.9,1039.8,482.2,1041.8,469.5,1043.9,456.8,1046.7,444.1,1048.7,431.5,1052.7],"7-5":[431.5,1052.7,420.0,1049.0,408.4,1044.7,396.9,1041.7,385.4,1038.6,373.9,1035.6,362.4,1032.3,350.8,1029.6],"5-0":[350.8,1029.6,348.0,1018.0,345.3,1007.4,342.6,998.1,340.0,988.9,337.4,978.0,334.6,967.7,331.7,957.7,328.6,948.7,325.3,938.0,321.6,929.0,318.0,921.3,314.0,913.1,309.7,904.0,305.1,893.8,300.5,884.1,295.7,874.9,291.0,864.8,286.3,857.2,281.8,849.6,277.4,839.5,273.3,829.4,269.6,820.8,265.9,812.4,262.5,804.0,259.3,795.0,256.3,786.1,253.4,776.4,250.5,768.0,247.7,759.9,244.9,751.8,242.0,743.4,239.0,734.6]};
+const STOP = [
+  ['Colombo Airport', 'I meet you at arrivals.', 'stop-airport.jpg', 'l'], ['Sigiriya', 'The rock fortress.', 'stop-sigiriya.jpg', ''], ['Kandy', 'The hill capital and its temple.', 'stop-kandy.jpg', 'l'],
+  ['Ella', 'The Nine Arch Bridge.', 'stop-ella.jpg', ''], ['Yala', 'A jeep safari.', 'stop-yala.jpg', ''], ['Galle', 'The old fort on the coast.', '', 'l'], ['Nuwara Eliya', 'Tea country, up in the hills.', 'stop-nuwara.jpg', 'l'], ['Mirissa', 'Beach time.', 'stop-mirissa.jpg', 't']];
+const PATHS = { '1-3': ['1-2', '2-6', '6-3'], '2-3': ['2-6', '6-3'], '4-5': ['4-7', '7-5'], '7-0': ['7-5', '5-0'] };
+const NSV = 'http://www.w3.org/2000/svg';
+function RouteMap(root) {
+  const q = s => root.querySelector(s), r0 = q('.r0'), r1 = q('.r1'), rig = q('.rig'), toy = q('.toy img'), bar = q('.tar i'), inp = q('input'), view = q('.view');
+  let P = [], S = [], ids = [], marks = [], len = 1, p = 0, id = 0, run = false, visible = false, hold = 0, at = -1, rest = 0, t0 = 0, cell = -1;
+  function set(list) {
+    ids = list; P = []; marks = [];
+    for (let k = 1; k < ids.length; k++) (PATHS[ids[k - 1] + '-' + ids[k]] || [ids[k - 1] + '-' + ids[k]]).forEach((key, n) => {
+      const a = LEG[key]; if (k === 1 && !n) marks.push(0);
+      for (let i = P.length ? 2 : 0; i < a.length; i += 2) P.push([a[i], a[i + 1]]);
+      const list = PATHS[ids[k - 1] + '-' + ids[k]]; if (!list || n === list.length - 1) marks.push(P.length - 1);
+    });
+    S = [0]; for (let i = 1; i < P.length; i++) S.push(S[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1])); len = S[S.length - 1];
+    marks = marks.map(i => S[i] / len); const d = 'M' + P.map(a => a.join(' ')).join('L'); r0.setAttribute('d', d); r1.setAttribute('d', d); r1.style.strokeDasharray = len + ' ' + len;
+    const uniq = [...new Set(ids)], g = q('.dots'), lab = q('.labels'); g.replaceChildren(); lab.replaceChildren();
+    uniq.forEach(i => { const k = ids.indexOf(i), pt = P[S.findIndex(s => s / len >= marks[k] - 1e-6)], c = document.createElementNS(NSV, 'circle'); c.setAttribute('cx', pt[0]); c.setAttribute('cy', pt[1]); c.setAttribute('r', 11); c.dataset.i = i; g.append(c);
+      const s = document.createElement('span'); s.textContent = i ? STOP[i][0] : 'Airport'; s.className = STOP[i][3]; s.dataset.i = i; s.style.left = pt[0] / 10 + '%'; s.style.top = pt[1] / 11.293 + '%'; lab.append(s); });
+    q('.names').replaceChildren(...ids.map((i, n) => { const e = document.createElement('li'), s = document.createElement('span'); s.textContent = i ? STOP[i][0] : 'Airport'; e.style.setProperty('--u', n / (ids.length - 1)); e.append(s); return e; }));
+    if (view) view.replaceChildren(...ids.map((i, n) => { const m = new Image(); m.alt = ''; m.loading = 'lazy'; m.dataset.k = n; m.src = n && !i ? 'stop-airport2.jpg' : STOP[i][2]; return STOP[i][2] ? m : ''; }).filter(Boolean));
+    at = -1; go(0);
+  }
+  /* the road strip spaces the stops evenly, so the vehicle sits exactly on a stop when it gets there */
+  const onRoad = v => { const n = marks.length - 1; let k = 0; while (k < n - 1 && v >= marks[k + 1]) k++; return (k + (v - marks[k]) / (marks[k + 1] - marks[k] || 1)) / n; };
+  const offRoad = u => { const n = marks.length - 1, x = Math.max(0, Math.min(1, u)) * n, k = Math.min(n - 1, Math.floor(x)); return marks[k] + (marks[k + 1] - marks[k]) * (x - k); };
+  function go(v) {
+    if (P.length < 2) return;
+    p = Math.max(0, Math.min(1, v)); const s = p * len; let a = 0, b = S.length - 1; while (b - a > 1) { const m = (a + b) >> 1; S[m] <= s ? a = m : b = m; }
+    const f = (s - S[a]) / (S[b] - S[a] || 1), x = P[a][0] + (P[b][0] - P[a][0]) * f, y = P[a][1] + (P[b][1] - P[a][1]) * f;
+    const A = P[Math.max(0, a - 1)], B = P[Math.min(P.length - 1, b + 1)], ang = Math.atan2(-(B[1] - A[1]) / .766, B[0] - A[0]), c = ((Math.round(ang / (Math.PI / 12)) % 24) + 24) % 24;
+    rig.style.transform = `translate3d(${x / 10}cqw,${y / 10}cqw,0)`; if (c !== cell) { cell = c; rig.style.backgroundPosition = `${(c % 6) * 20}% ${Math.floor(c / 6) * 100 / 3}%`; }
+    const u = onRoad(p); r1.style.strokeDashoffset = len - s; { const w = toy.parentNode.clientWidth; const t = toy.offsetWidth || 104; bar.style.transform = `scaleX(${(u * w + t / 2) / (w + t)})`; } toy.style.transform = `translate3d(${u * toy.parentNode.clientWidth}px,${run && !rest ? Math.sin(s / 9) * .7 : 0}px,0)`;
+    inp.value = Math.round(u * 1000); let k = 0; marks.forEach((m, i) => { if (p >= m - .0015) k = i; });
+    if (k !== at) { at = k; const i = ids[k], st = STOP[i]; q('.now b').textContent = st[0]; q('.now span').textContent = k && k === ids.length - 1 && !i ? 'Time to fly home.' : st[1]; inp.setAttribute('aria-valuetext', st[0]);
+      root.querySelectorAll('[data-i]').forEach(e => e.classList.toggle('on', +e.dataset.i === i)); root.querySelectorAll('.names li').forEach((e, n) => e.classList.toggle('on', n === k));
+      if (view) { const m = [...view.children].filter(e => +e.dataset.k <= k).pop(); [...view.children].forEach(e => e.classList.toggle('on', e === m)); } }
+  }
+  function step(t) {
+    id = 0; if (!run || !visible) return; const dt = Math.min(50, t - t0 || 16); t0 = t;
+    if (hold > t) { /* someone is dragging or just let go */ } else if (rest > 0) { rest -= dt; if (rest <= 0 && p >= 1) go(0), rest = 900; } else {
+      const before = at, nx = marks[at + 1] ?? 1, d = Math.min(nx - p, p - marks[at]) * len, v = .035 + .085 * Math.min(1, Math.max(0, d) / 45);
+      go(p + v * dt / len); if (at !== before) { go(marks[at]); rest = p >= 1 ? 2600 : 1300; }
+    }
+    id = requestAnimationFrame(step);
+  }
+  const wake = () => { if (run && visible && !id) { t0 = performance.now(); id = requestAnimationFrame(step); } };
+  const take = v => { hold = performance.now() + 3500; rest = 0; go(v); };
+  inp.addEventListener('input', () => take(offRoad(inp.value / 1000)));
+  /* finger or mouse on the road: works from anywhere on the strip, which an iPhone slider does not */
+  const track = q('.track'); let grab = null;
+  const along = e => { const b = toy.parentNode.getBoundingClientRect(); return (e.clientX - b.left - toy.offsetWidth / 2 - grab.off) / b.width; };
+  track.addEventListener('pointerdown', e => { if (e.button) return; grab = { id: e.pointerId, off: 0 }; const d = along(e) - onRoad(p); grab.off = Math.abs(d) * toy.parentNode.clientWidth < toy.offsetWidth * .6 ? d * toy.parentNode.clientWidth : 0; try { track.setPointerCapture(e.pointerId); } catch (_) {} take(offRoad(along(e))); });
+  track.addEventListener('pointermove', e => { if (grab && e.pointerId === grab.id) take(offRoad(along(e))); });
+  ['pointerup', 'pointercancel'].forEach(n => track.addEventListener(n, () => { grab = null; }));
+  /* or drag the vehicle on the map itself: it snaps to the nearest bit of road close by */
+  let held = false;
+  rig.addEventListener('pointerdown', e => { if (e.button) return; held = true; try { rig.setPointerCapture(e.pointerId); } catch (_) {} take(p); });
+  rig.addEventListener('pointermove', e => {
+    if (!held) return; const b = q('.land').getBoundingClientRect(), x = (e.clientX - b.left) / b.width * 1000, y = (e.clientY - b.top) / b.width * 1000; let best = p, bd = 1e9;
+    for (let i = 0; i < P.length; i++) { const v = S[i] / len; if (Math.abs(v - p) > .14) continue; const d = Math.hypot(P[i][0] - x, P[i][1] - y) + Math.abs(v - p) * 60; if (d < bd) { bd = d; best = v; } }
+    take(p + (best - p) * .6);
+  });
+  ['pointerup', 'pointercancel'].forEach(n => rig.addEventListener(n, () => { held = false; }));
+  seen(root, v => { visible = v; if (v) { go(p); wake(); } }, { rootMargin: '-10% 0px' });
+  new ResizeObserver(() => go(p)).observe(root);
+  return { set, skin(c) { rig.style.backgroundImage = `url(top-${c}.webp)`; toy.src = `side-${c}.webp`; }, play() { if (calm.matches) return go(1); run = true; rest = 900; wake(); }, stop() { run = false; } };
+}
+const main = RouteMap($('.main')), mini = RouteMap($('.mini')); maps.push(main, mini);
+main.set([0, 1, 2, 6, 3, 4, 7, 0]); main.play();
+const dlg = $('#route');
+$$('a[data-route]').forEach(a => a.addEventListener('click', e => {
+  if (!dlg.showModal) return; e.preventDefault(); $('#rt').textContent = a.dataset.title; dlg.querySelector('.days').textContent = a.dataset.days; dlg.querySelector('.go').href = a.href;
+  document.documentElement.style.overflow = 'hidden'; dlg.showModal(); mini.set(a.dataset.route.split(',').map(Number)); mini.play();
+}));
+dlg.querySelector('.x').onclick = () => dlg.close();
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+dlg.addEventListener('close', () => { mini.stop(); document.documentElement.style.overflow = ''; });
+
+/* ---------- start ---------- */
+$$('[name=car]').forEach(r => r.addEventListener('change', () => pick(r.value)));
+pick($('[name=car]:checked').value); unit = pickUnit.value; prices();
+seen(stage, (v, o) => { if (v) { o.disconnect(); near = true; park(on, 1); } }, { rootMargin: '700px' });
+
+/* reviews: one tall strip of photos that drifts along. Swipe it, or tap a photo to read the review */
+const RV = [{"i": "g-train.jpg", "q": "Great driver, kind and went above and beyond.", "w": "David Cummins", "e": "Google review", "t": "Five days on the road with Aussie Dave.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "v-klemen.jpg", "q": "Nalin felt like a member of our family.", "w": "Klemen Kani", "e": "Facebook, December 2026", "t": "From our river boat ride together.", "l": "https://www.facebook.com/share/p/1EY3w9UqDy/", "o": 1}, {"i": "g-garden.jpg", "q": "Nalin is a trustworthy driver.", "w": "Nicole El Haddad", "e": "Google review", "t": "Colombo to Ella, with no delays.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-fall.jpg", "q": "We honestly couldn’t have asked for a better driver.", "w": "Ann Churchley", "e": "Facebook, August 2026", "t": "Ann calls me honest and flexible, and says I helped arrange a safari.", "l": "https://www.facebook.com/groups/srilankatraveladvices/posts/1954696338541873/", "o": 0}, {"i": "g-jeep.jpg", "q": "Never pushy or salesy.", "w": "Anita Taylor", "e": "Google review", "t": "I met Anita at the airport, then we drove to Sigiriya and I arranged a jeep safari.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-kandy.jpg", "q": "He was like a member of the family", "w": "Danijel Lorbek", "e": "Google review", "t": "A week around the island. I helped book the train and safari tickets too.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-safari.jpg", "q": "Extremely helpful, reliable and trustworthy", "w": "Sunil Kunnath", "e": "Google review", "t": "When his daughter missed her flight, my wife and I picked her up late that night.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-stop.jpg", "q": "Fair price and amazing driver!", "w": "Jamila Pamintuan", "e": "Google review", "t": "Colombo, Ella and a private jeep in Yala National Park.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-temple.jpg", "q": "10/10 experience", "w": "Hannah Massie", "e": "Google review", "t": "Ten days around Sri Lanka.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-friends.jpg", "q": "It felt like we were on a road trip with a friend", "w": "Tamara Kocbek", "e": "Google review", "t": "Mountains, busy cities and plenty of local food.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-car.jpg", "q": "Meeting Nalin was absolutely the right decision!", "w": "Arnau López, translated", "e": "Google review", "t": "Negombo to Sigiriya, stopping at the best places on the way.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-cafe.jpg", "q": "We were sad to say goodbye", "w": "Aziza Williams", "e": "Google review", "t": "Ten days together, with plenty of local tips.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-sun.jpg", "q": "I would definitely book with you again next time.", "w": "Kana M, translated", "e": "Google review", "t": "Kana remembers the jokes and the smiles.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}, {"i": "g-lunch.jpg", "q": "He truly made our experience unforgettable!", "w": "Mary Semer", "e": "Google review", "t": "Mary liked that I was patient with every question.", "l": "https://maps.app.goo.gl/qHYUf55HuxUiVaUCA", "o": 0}], reel = $('.reel'), ul = reel.querySelector('ul'), rv = $('#rv');
+[...ul.children].forEach(li => { const c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.querySelector('button').tabIndex = -1; c.querySelector('img').loading = 'eager'; ul.append(c); });
+let rx = 0, rid = 0, rt = 0, rvis = false, rest = 0;
+const half = () => ul.children[RV.length].offsetLeft - ul.children[0].offsetLeft;
+function drift(t) {
+  rid = 0; if (!rvis || rv.open) return; const dt = Math.min(50, t - rt || 16); rt = t;
+  if (t > rest) { if (Math.abs(reel.scrollLeft - rx) > 2) rx = reel.scrollLeft; rx += dt * .034; if (rx >= half()) rx -= half(); reel.scrollLeft = rx; } else rx = reel.scrollLeft;
+  rid = requestAnimationFrame(drift);
+}
+const roll = () => { if (rvis && !rid && !calm.matches) { rt = performance.now(); rid = requestAnimationFrame(drift); } };
+const wait = ms => { rest = performance.now() + ms; };
+seen(reel, v => { rvis = v; roll(); });
+['touchstart', 'wheel', 'focusin', 'keydown'].forEach(n => reel.addEventListener(n, () => wait(3500), { passive: true }));
+reel.addEventListener('touchmove', () => wait(3500), { passive: true }); reel.addEventListener('touchend', () => wait(2600), { passive: true });
+reel.addEventListener('mouseenter', () => wait(1e9)); reel.addEventListener('mouseleave', () => wait(300));
+/* mouse users can drag the strip too */
+let pull = null, moved = 0;
+reel.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse' && !e.button) { pull = { x: e.clientX, s: reel.scrollLeft }; moved = 0; } });
+addEventListener('pointermove', e => { if (!pull) return; const d = e.clientX - pull.x; moved = Math.max(moved, Math.abs(d)); if (moved > 4) reel.scrollLeft = pull.s - d; });
+addEventListener('pointerup', () => { pull = null; });
+reel.addEventListener('dragstart', e => e.preventDefault());
+let cur = 0;
+function read(k) {
+  cur = (k + RV.length) % RV.length; const d = RV[cur], f = d.e.startsWith('Facebook');
+  const im = rv.querySelector('.rvp img'); im.src = d.i; im.alt = d.o ? `Photo from ${d.w}'s trip` : ''; rv.querySelector('.from').textContent = d.o ? `Photo from ${d.w.split(' ')[0]}'s trip` : "Photo from Nalin's trips";
+  $('#rvq').textContent = '\u201c' + d.q + '\u201d'; rv.querySelector('.sum').textContent = d.t; rv.querySelector('.who').textContent = `${d.w}. ${d.e}`; rv.querySelector('.st').hidden = f;
+  const g = rv.querySelector('.go'); g.href = d.l; g.textContent = f ? 'Read the full post on Facebook' : 'Read the full review on Google';
+}
+reel.addEventListener('click', e => { const b = e.target.closest('[data-rv]'); if (!b || moved > 4) { moved = 0; return; } if (!rv.showModal) { location.href = RV[b.dataset.rv].l; return; } read(+b.dataset.rv); document.documentElement.style.overflow = 'hidden'; rv.showModal(); });
+rv.querySelectorAll('[data-go]').forEach(b => b.onclick = () => read(cur + +b.dataset.go));
+rv.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) read(cur + d); });
+rv.querySelector('.x').onclick = () => rv.close(); rv.addEventListener('click', e => { if (e.target === rv) rv.close(); });
+rv.addEventListener('close', () => { document.documentElement.style.overflow = ''; wait(1500); roll(); });
+/* photos at the top take turns. Tap for the next one */
+const shot = $('.shot'), pips = $('.pips'); let sn = 0, sv = true, st = 0;
+const turn = (n, by) => { const a = [...shot.querySelectorAll('img')]; const go = () => { a[sn].classList.remove('on'); pips.children[sn].classList.remove('on'); sn = n % a.length; a[sn].classList.add('on'); pips.children[sn].classList.add('on'); }; const t = a[n % a.length]; t.complete && t.naturalWidth ? go() : t.decode().then(go, () => {}); clearTimeout(st); if (!calm.matches) st = setTimeout(tock, by ? 8000 : 5000); };
+const tock = () => { if (sv && !document.hidden) turn(sn + 1); else st = setTimeout(tock, 1500); };
+const fill = () => {
+  [['hero-2.jpg', 'Nalin with two guests holding coconuts by the road'], ['hero-3.jpg', 'Nalin with two guests in front of a golden temple'], ['hero-4.jpg', 'Nalin with three guests in front of a mountain'], ['hero-5.jpg', 'Nalin with two guests on a forest road']].forEach(([s, a]) => shot.insertBefore(Object.assign(new Image(), { src: s, alt: a, decoding: 'async' }), pips));
+  pips.replaceChildren(...[0, 1, 2, 3, 4].map(k => Object.assign(document.createElement('i'), { className: k ? '' : 'on' })));
+  seen(shot, v => { sv = v; }); shot.addEventListener('click', () => turn(sn + 1, true)); if (!calm.matches) st = setTimeout(tock, 4000);
+};
+document.readyState === 'complete' ? fill() : addEventListener('load', fill, { once: true });
+/* numbers count up once */
+$$('.stats [data-n]').forEach(b => { const n = +b.dataset.n, s = b.dataset.s || '', d = s ? 1 : 0; seen(b, (v, o) => { if (v) { o.disconnect(); tween(1100, k => b.textContent = show(n * ease(k), d) + s); } }); });
+/* photos open as they arrive */
+if (!calm.matches) { document.documentElement.classList.add('js'); $$('.ph').forEach(p => seen(p, (v, o) => { if (v) { p.classList.add('in'); o.disconnect(); } }, { rootMargin: '0px 400px -6% 400px' })); }
+/* the little tuk-tuk on the top bar shows how far down the page you are. Drag it to drive through the page */
+const btn = ride.parentNode, lane = btn.parentNode, far = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
+let q = 0, lastY = scrollY, face = 1, tug = null;
+const prog = () => { q = 0; if (Math.abs(scrollY - lastY) > 2) { face = scrollY > lastY ? 1 : -1; lastY = scrollY; } btn.style.transform = `translate3d(${Math.min(1, Math.max(0, scrollY / far())) * lane.clientWidth}px,0,0)`; ride.style.transform = `scaleX(${face})`; };
+addEventListener('scroll', () => { if (!q) q = requestAnimationFrame(prog); }, { passive: true }); addEventListener('resize', prog); prog();
+btn.addEventListener('pointerdown', e => { if (e.button) return; tug = { id: e.pointerId, x: e.clientX, y: scrollY }; btn.classList.add('held'); try { btn.setPointerCapture(e.pointerId); } catch (_) {} });
+btn.addEventListener('pointermove', e => { if (tug && e.pointerId === tug.id) scrollTo({ top: tug.y + (e.clientX - tug.x) / lane.clientWidth * far(), behavior: 'instant' }); });
+['pointerup', 'pointercancel'].forEach(n => btn.addEventListener(n, () => { tug = null; btn.classList.remove('held'); }));
+btn.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); scrollBy({ top: d * innerHeight * .8 }); } });
+})();
+</script>
+</body>
+</html>
