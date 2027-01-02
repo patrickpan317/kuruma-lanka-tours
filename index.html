@@ -60,7 +60,7 @@ h1 span{display:block;font-size:clamp(20px,.3em,27px);line-height:1.15;letter-sp
 .unit{display:inline-flex;flex-direction:column;gap:6px;margin-bottom:20px;font-weight:700;font-size:15px}
 .unit select{-webkit-appearance:none;appearance:none;height:52px;min-width:250px;border:2px solid var(--maroon);border-radius:14px;color:var(--maroon);font:900 17px "Work Sans",Arial,sans-serif;padding:0 44px 0 16px;cursor:pointer;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%238d153a' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 16px center/14px}
 .deal{margin-top:20px;font-size:15px;line-height:1.5}.deal p+p{margin-top:8px}.deal .rate{color:var(--soft);font-size:14px}
-.pal{position:absolute;right:-1%;bottom:3%;height:52%;aspect-ratio:200/280;padding:0;border:0;background:none;cursor:pointer;opacity:0;transform:translateX(70%);transition:transform .8s cubic-bezier(.2,.9,.25,1.1),opacity .3s;-webkit-tap-highlight-color:transparent}
+.pal{position:absolute;right:-4%;bottom:3%;height:52%;aspect-ratio:200/280;padding:0;border:0;background:none;cursor:pointer;opacity:0;transform:translateX(70%);transition:transform .8s cubic-bezier(.2,.9,.25,1.1),opacity .3s;-webkit-tap-highlight-color:transparent}
 .pal.here{opacity:1;transform:none}.pal i{position:absolute;inset:0;background:url(nalin-wave.webp) 0 0/1200% 100% no-repeat}.pal.wave i{animation:wave 1.05s steps(12) 3}@keyframes wave{to{background-position:109.0909% 0}}
 .pal .say{position:absolute;bottom:98%;right:8%;background:#fff;color:var(--ink);font:900 14px/1.25 "Work Sans",Arial,sans-serif;padding:9px 14px;border-radius:14px 14px 3px 14px;white-space:nowrap;opacity:0;transform:scale(.8);transform-origin:100% 100%;transition:.25s}.pal.talk .say{opacity:1;transform:none}
 .car h3{font-size:24px;color:var(--ink)}.price{font-size:20px;line-height:1;margin-top:10px;color:var(--maroon);white-space:nowrap}.price b{font-size:clamp(50px,5.4vw,74px);letter-spacing:-.045em;font-variant-numeric:tabular-nums lining-nums}
@@ -146,7 +146,7 @@ section{padding:56px 0}nav .w{gap:10px}nav .brand{font-size:17px;gap:8px}.flag{w
 .show{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "stage" "picks" "info";grid-template-rows:none;gap:0}.head h2{margin-bottom:0}
 .stage{margin:0 calc(-1*var(--gut))}.stage canvas{border-radius:0}
 .picks{gap:8px;margin-top:12px}.pick{flex-direction:column;align-items:center;text-align:center;gap:4px;padding:8px 2px 10px;border-radius:12px}.pick img{width:94%;height:50px}.pick b{font-size:14px}.pick small{font-size:13px}
-.info{padding-top:22px}.unit{display:flex}.unit select{width:100%}.pal{height:50%;right:1%}.pal .say{font-size:13px;padding:7px 11px}.photos img{height:230px}.reel button{width:264px;height:396px}.more{grid-template-columns:1fr;gap:10px}#rv[open]{display:block}.rvp{min-height:0;aspect-ratio:1/1}.rvp img{object-position:50% 30%}.rvt{padding:18px 20px 22px;gap:10px}.rvt blockquote{font-size:23px}.price b{font-size:min(60px,15vw)}.car .btn{width:100%;min-height:54px}
+.info{padding-top:22px}.unit{display:flex}.unit select{width:100%}.pal{height:50%;right:-3%}.pal .say{font-size:13px;padding:7px 11px}.photos img{height:230px}.reel button{width:264px;height:396px}.more{grid-template-columns:1fr;gap:10px}#rv[open]{display:block}.rvp{min-height:0;aspect-ratio:1/1}.rvp img{object-position:50% 30%}.rvt{padding:18px 20px 22px;gap:10px}.rvt blockquote{font-size:23px}.price b{font-size:min(60px,15vw)}.car .btn{width:100%;min-height:54px}
 #way{padding:52px 0 36px}.main{display:block;padding:0}.main .land{margin:-14px 0 0;-webkit-mask:linear-gradient(transparent,#000 9%,#000 97%,transparent);mask:linear-gradient(transparent,#000 9%,#000 97%,transparent)}
 .main .drive{position:relative;padding:0 var(--gut);margin-top:-6px}.main .view{position:absolute;right:12px;top:0;width:37%;transform:translateY(calc(-112.93vw + 42px));border-radius:12px;border:3px solid #fff}.now{margin-top:0}.now b{font-size:28px}.main .names{display:none}
 .conv,.about,.intro{grid-template-columns:1fr;gap:24px}.intro{text-align:center;justify-items:center}.intro>.ph{width:100%;max-width:420px}.about figure{order:2}.fx{text-align:left}
@@ -213,6 +213,7 @@ dialog .names{display:block;height:0}dialog .names span{display:none}dialog .rma
 
 @media(min-width:821px){.hero h1,.hero p{text-wrap:balance}h1{white-space:nowrap}h1 span{white-space:normal}.hero .acts{flex-wrap:nowrap}.hero .acts .btn{white-space:nowrap}}
 @media(min-width:821px) and (max-width:1100px){.copy{padding-right:24px}.hero .acts .btn{padding-inline:16px;font-size:15px}}
+@media(min-width:1400px){.pal{right:-8%}}
 /* big windows: text and photo sit together in the middle, and the photo shows whole */
 @media(min-width:1500px){
 nav .w,.trust.w{max-width:1440px}
