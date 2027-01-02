@@ -499,8 +499,14 @@ function drift(t) {
 const roll = () => { if (rvis && !rid && !calm.matches) { rt = performance.now(); rid = requestAnimationFrame(drift); } };
 const wait = ms => { rest = performance.now() + ms; };
 seen(reel, v => { rvis = v; roll(); });
-['touchstart', 'wheel', 'focusin', 'keydown'].forEach(n => reel.addEventListener(n, () => wait(3500), { passive: true }));
-reel.addEventListener('touchmove', () => wait(3500), { passive: true }); reel.addEventListener('touchend', () => wait(2600), { passive: true });
+/* only a sideways swipe or scroll pauses the strip. Scrolling up or down the page past it does not */
+['focusin', 'keydown'].forEach(n => reel.addEventListener(n, () => wait(3500)));
+reel.addEventListener('wheel', e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY) || e.shiftKey) wait(2000); }, { passive: true });
+let th = null;
+reel.addEventListener('touchstart', e => { const t = e.touches[0]; th = { x: t.clientX, y: t.clientY, way: 0 }; wait(6e4); }, { passive: true });
+reel.addEventListener('touchmove', e => { if (!th || th.way) return; const t = e.touches[0], dx = Math.abs(t.clientX - th.x), dy = Math.abs(t.clientY - th.y); if (Math.max(dx, dy) < 6) return; th.way = dx > dy ? 1 : 2; if (th.way === 2) wait(0); }, { passive: true });
+['touchend', 'touchcancel'].forEach(n => reel.addEventListener(n, () => { wait(th && th.way === 1 ? 2000 : 0); th = null; }, { passive: true }));
+reel.addEventListener('scroll', () => { if (Math.abs(reel.scrollLeft - rx) > 2 && !(th && th.way !== 2)) wait(2000); }, { passive: true });
 /* with a mouse over it the strip slows down but keeps moving */
 reel.addEventListener('mouseenter', () => { over = true; }); reel.addEventListener('mouseleave', () => { over = false; });
 /* mouse users can drag the strip too */
